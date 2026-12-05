@@ -1,0 +1,7 @@
+Deployment choices:
+- Render Web Service hosts the Flask website.
+- Supabase stores the persistent learning library.
+- Google Gemini API analyzes uploaded lessons, public YouTube videos, and public webpages, and handles chat.
+- The default model is gemini-3.8-flash.
+- Keep the GitHub repository private and all credentials in Render environment variables.
+- The website accepts uploads up to 50 MB and public HTTPS links. YouTube URL understanding is a preview feature with provider limits.
